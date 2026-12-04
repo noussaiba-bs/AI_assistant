@@ -1,0 +1,15 @@
+langchain>=0.3
+langchain-community>=0.3
+langchain-groq>=0.2
+langchain-pinecone>=0.2
+langchain-huggingface>=0.1
+langchain-text-splitters>=0.3
+pinecone>=5.0
+neo4j>=5.20
+sentence-transformers>=3.0
+pypdf>=4.0
+python-dotenv>=1.0
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+streamlit>=1.40
